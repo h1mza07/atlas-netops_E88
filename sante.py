@@ -3,7 +3,7 @@ from datetime import datetime
 from commun import DOSSIER, executer
 from inventaire import equipements, jeton, lire
 
-SEUIL_SANTE = 80
+SEUIL_SANTE = 100
 
 
 def main():
